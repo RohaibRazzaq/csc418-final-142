@@ -1,0 +1,9 @@
+prometheus_version: "2.53.3"
+node_exporter_version: "1.8.2"
+prometheus_scrape_interval: "15s"
+node_exporter_job_name: "node_exporter"
+node_exporter_target: "localhost:9100"
+app_job_name: "shopcalc-142"
+app_target: "localhost:8142"
+app_metrics_path: "/metrics"
+high_cpu_threshold: 70
