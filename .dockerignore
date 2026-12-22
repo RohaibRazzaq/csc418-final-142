@@ -1,0 +1,12 @@
+.git
+.github
+docs
+src
+target/*
+!target/shopcalc.jar
+*.md
+*.log
+*.pem
+*.key
+Jenkinsfile
+ansible
